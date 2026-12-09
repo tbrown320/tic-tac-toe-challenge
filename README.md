@@ -2,6 +2,8 @@
 
 A two-player Tic-Tac-Toe game in the browser. X goes first, three in a row wins.
 
+Live Link: https://tbrown320.github.io/tic-tac-toe-challenge/
+
 ![Tic-Tac-Toe Screenshot](Tic-Tac-Toe.png)
 
 ## What it does
